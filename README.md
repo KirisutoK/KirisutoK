@@ -7,18 +7,19 @@ I am very interested in technology, especially **software engineering**, **algor
 - I am most experienced with `Java`, and I also build websites with `HTML`, `CSS` and `JavaScript`.
 - I am currently looking for software engineering internships and co-ops.
 - I believe AI is one of the best tools a programmer can use as a helping assistant.
-- I am currently working on **ChronoSuite**, a Java productivity suite moving from a CLI to a JavaFX desktop app.
+- I am currently working through my **Java OOP self-study plan** to get ready for Data Structures next semester.
 
 ---
 
 ### **F E A T U R E D &nbsp; P R O J E C T S**
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**ChronoSuite**](https://github.com/KirisutoK/ChronoSuite) | Console productivity suite with milestone and subscription tracking, password-protected JSON saves and activity logs | Java, Gson |
-| [**Animal Championship Game**](https://github.com/KirisutoK/Java) | Text-based, turn-based adventure game with random encounters, leveling and an Arena | Java |
-| [**The Energy Problem behind AI**](https://kirisutok.github.io/AI-Data-Center-Problem-Solution/) | Informational website on how AI data centers affect local power, heat and water | HTML, CSS |
-| [**Anime Obby**](https://www.roblox.com/games/3221386111/Anime-Obby) | Roblox obstacle course with autosave, a Discord feedback system and 2,400+ combined visits | Lua, Roblox Studio |
+| Project                                                                               | Description | Tech |
+|---------------------------------------------------------------------------------------|-------------|------|
+| [**ChronoSuite**](https://github.com/KirisutoK/ChronoSuite)                           | ~2,900-line console productivity suite (v1.0) with milestone and subscription tracking, monthly/yearly cost totals, password-protected JSON saves and activity logs | Java, Gson |
+| [**Bella Jewellers LLC**](https://bellajewellersllc.com)                              | Live e-commerce website I built from scratch for a local jewelry business, handling real online orders and payments since 2025 | Wix |
+| [**JavaFX Art 01**](https://github.com/KirisutoK/JavaFX-Art-01)                       | A sunset over the sea built with JavaFX shapes and coded radiance, polished with hand-drawn layers and color-shifting buttons | Java, JavaFX |
+| [**Animal Championship Game**](https://github.com/KirisutoK/Animal-Championship-Game) | Text-based, turn-based adventure game with random encounters, leveling and an Arena | Java |
+| [**Anime Obby**](https://www.roblox.com/games/3221386111/Anime-Obby)                  | Roblox obstacle course with autosave, a Discord feedback system and 2,400+ combined visits | Lua, Roblox Studio |
 
 ---
 
@@ -36,6 +37,8 @@ I am very interested in technology, especially **software engineering**, **algor
 
 ### **T O O L S**
 
+![JavaFX](https://img.shields.io/badge/-JavaFX-000000?style=for-the-badge&logo=openjdk&logoColor=white)
+![Gson](https://img.shields.io/badge/-Gson-000000?style=for-the-badge&logo=google&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ_IDEA-000000?style=for-the-badge&logo=IntelliJIDEA&logoColor=white)
 ![VSCode](https://img.shields.io/badge/-VSCode-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-000000?style=for-the-badge&logo=git&logoColor=white)
@@ -72,6 +75,7 @@ I am very interested in technology, especially **software engineering**, **algor
 
 ### **C O N T A C T &nbsp; M E**
 
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://kirisutok.github.io/Portfolio-2.0/)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christ-aerjil-dampog-246673345/)
 [![Handshake](https://img.shields.io/badge/-Handshake-000000?style=for-the-badge&logo=Handshake&logoColor=white)](https://app.joinhandshake.com/profiles/christaerjil_dampog)
 [![Email](https://img.shields.io/badge/-Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:KirisutoK@gmail.com)
